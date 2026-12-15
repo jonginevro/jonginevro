@@ -1,7 +1,7 @@
 ## Hi, I'm Jonathan 👋
 💻 Software Development Engineer at Amazon \
 🎓 University of Toronto, Computer Science '25 \
-🌐 Personal portfolio at [jonginevro.com](https://www.jonginevro.com) \
+🌐 Personal portfolio at [jonginevro.github.io](https://jonginevro.github.io/) \ 
 🤝 Feel free to reach out and connect via [LinkedIn](https://www.linkedin.com/in/jonathan-ginevro) or [Email](mailto:jonathan.ginevro@outlook.com)
 
 ### 🛠️ Tech Stack
